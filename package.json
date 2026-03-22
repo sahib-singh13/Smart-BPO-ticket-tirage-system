@@ -1,0 +1,13 @@
+{
+  "name": "smart-bpo",
+  "private": true,
+  "workspaces": [
+    "frontend/*",
+    "backend/services/*",
+    "backend/packages/*"
+  ],
+  "scripts": {
+    "lint": "echo 'add lint later'",
+    "test": "echo 'add tests later'"
+  }
+}

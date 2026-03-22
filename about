@@ -1,0 +1,3 @@
+Built a full‑stack, event‑driven microservices ticket‑triage system using Node.js, Express, React, and REST APIs.
+Implemented Kafka async processing, Redis caching, MongoDB/MySQL persistence (Prisma), and NGINX load balancing.
+Integrated Gemini AI with structured JSON outputs to auto‑classify tickets and assign severity scores.

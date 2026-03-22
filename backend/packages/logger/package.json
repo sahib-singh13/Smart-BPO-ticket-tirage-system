@@ -1,0 +1,9 @@
+{
+  "name": "@smart-bpo/logger",
+  "version": "0.1.0",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "dependencies": {
+    "pino": "^9.3.2"
+  }
+}
